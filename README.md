@@ -41,7 +41,7 @@ npx skills add isatimur/bizcard-md
 Command line (Node 20 or newer):
 
 ```bash
-npx bizcard-md render card.json --sheet a4
+npx github:isatimur/bizcard-md render card.json --sheet a4
 ```
 
 ## Ask your agent
