@@ -1,0 +1,13 @@
+{
+  "$schema": "../schema/bizcard-md.schema.json",
+  "name": "Kenji Arroyo",
+  "title": "Freelance backend developer",
+  "phone": "+1 312 555 0143",
+  "email": "kenji@arroyo.example",
+  "website": "arroyo.example",
+  "socials": ["code.arroyo.example"],
+  "message": "APIs, data pipelines and the quiet glue between them. Open to new work from March.",
+  "qr": true,
+  "theme": "mono",
+  "size": "us"
+}

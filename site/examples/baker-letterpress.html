@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="en" dir="ltr" data-fit="pending">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Marguerite Okafor</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&amp;family=Cormorant+SC:wght@500;600;700&amp;display=block">
+<style>
+@page{size:61mm 61mm;margin:0}
+:root{--page-w:61mm;--page-h:61mm}
+
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-print-color-adjust:exact;print-color-adjust:exact;-webkit-text-size-adjust:100%}
+body{background:#d8d7d3;color:#1d1d1f;font:13px/1.4 system-ui,-apple-system,"Segoe UI",sans-serif;min-height:100vh;padding:40px 20px;display:flex;flex-direction:column;align-items:center;gap:40px}
+.person,.preview{display:flex;flex-wrap:wrap;gap:28px;justify-content:center;align-items:flex-start}
+.preview{flex-direction:column;align-items:center;gap:12px}
+.preview .pair{display:flex;flex-wrap:wrap;gap:20px;justify-content:center}
+.view{display:flex;flex-direction:column;align-items:center;gap:10px}
+.view figcaption,.preview>figcaption{font-size:13px;color:#4a4a4f}
+.preview>figcaption b{color:#1d1d1f}
+.page{position:relative;flex:none;background:#fff;box-shadow:0 1px 2px rgba(0,0,0,.1),0 16px 40px rgba(0,0,0,.16)}
+.side{position:relative;flex:none;width:calc(var(--w) + 2 * var(--b));height:calc(var(--h) + 2 * var(--b));overflow:hidden;
+  font-size:calc(var(--scale,1) * 7.5pt);line-height:1.3;--b:3mm;--safe:6mm}
+.side>.art{position:absolute;inset:0;overflow:hidden}
+.side>.safe{position:absolute;inset:calc(var(--b) + max(3mm, var(--pad, 4mm)));display:flex;flex-direction:column;overflow:hidden}
+.side img.logo{display:block;object-fit:contain;object-position:var(--logo-pos,left center)}
+[dir="rtl"] .side img.logo{--logo-pos:right center}
+.side .qr svg{display:block;width:100%;height:auto}
+.side .ltr{direction:ltr;unicode-bidi:isolate}
+[dir="rtl"] .side *{letter-spacing:0!important}
+.guides{position:absolute;inset:0;pointer-events:none}
+.guides i{position:absolute;display:block}
+.guides .g-trim{inset:var(--b);outline:.2mm dashed #00a3e0}
+.guides .g-safe{inset:var(--safe);outline:.2mm dashed #e6007e}
+.sheet .slot{position:absolute;overflow:hidden}
+.sheet .slot>.side{position:absolute}
+.sheet .marks{position:absolute;left:0;top:0}
+.sheet .slug{position:absolute;font:4.6pt/1.3 ui-monospace,"SF Mono",Menlo,Consolas,monospace;color:#555;overflow-wrap:anywhere}
+.sheet .slug span{white-space:nowrap}
+.legend{font-size:13px;color:#4a4a4f;text-align:center;max-width:640px}
+.legend .k-trim{color:#0088bb}.legend .k-safe{color:#c4006b}
+@media print{
+  html,body{width:var(--page-w);height:var(--page-h)}
+  body{background:none;padding:0;display:block;min-height:0}
+  .person,.view,.preview,.pair{display:block}
+  figcaption,.legend{display:none}
+  .page{box-shadow:none;break-after:page}
+  .page.last{break-after:auto}
+  .guides{display:none}
+  .print-guides .guides{display:block}
+}
+
+.theme-letterpress{--pad:5mm;background-color:#eeece5;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220'%3E%3Cfilter id='a'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .32 0 0 0 0 .3 0 0 0 0 .26 0 0 0 .11 0'/%3E%3C/filter%3E%3Cfilter id='b'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.012 .35' numOctaves='2' seed='7' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .4 0 0 0 0 .38 0 0 0 0 .33 0 0 0 .09 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23a)'/%3E%3Crect width='100%25' height='100%25' filter='url(%23b)'/%3E%3C/svg%3E"),radial-gradient(120% 90% at 30% 20%,rgba(255,255,255,.55),rgba(255,255,255,0) 60%),linear-gradient(180deg,#f1efe9,#e9e7df);color:#1b2745;font-family:"Cormorant Garamond","Cormorant","EB Garamond",Garamond,"Noto Naskh Arabic",serif;font-size:calc(var(--scale,1) * 7.6pt)}
+.theme-letterpress .safe{justify-content:space-between;align-items:center;text-align:center}
+.theme-letterpress .safe>*{flex:none;max-width:100%}
+.theme-letterpress .lp-top{min-height:1em}
+.theme-letterpress .lp-company{font-family:"Cormorant SC","Cormorant Garamond",Garamond,"Noto Naskh Arabic",serif;font-weight:600;font-size:.86em;letter-spacing:.32em;text-transform:lowercase;font-variant:small-caps;padding-inline-start:.32em;text-shadow:0 -.22pt .05pt rgba(10,14,30,.42),0 .32pt .12pt rgba(255,255,255,.92)}
+.theme-letterpress img.lp-logo{height:6.5mm;max-width:30mm;--logo-pos:center;filter:grayscale(1) contrast(1.15) brightness(.55) sepia(.25) hue-rotate(185deg) saturate(1.6);mix-blend-mode:multiply}
+.theme-letterpress .lp-name{font-family:"Cormorant SC","Cormorant Garamond",Garamond,"Noto Naskh Arabic",serif;font-weight:600;font-size:2.15em;line-height:1.02;letter-spacing:.12em;padding-inline-start:.12em;text-shadow:0 -.22pt .05pt rgba(10,14,30,.42),0 .32pt .12pt rgba(255,255,255,.92)}
+.theme-letterpress .lp-title{margin-top:.35em;font-style:italic;font-size:1.22em;letter-spacing:.01em;text-shadow:0 -.22pt .05pt rgba(10,14,30,.42),0 .32pt .12pt rgba(255,255,255,.92)}
+.theme-letterpress .lp-rule{display:flex;align-items:center;gap:1.6mm;width:24mm}
+.theme-letterpress .lp-rule i{flex:1;height:.28mm;background:#1b2745;box-shadow:0 -.15pt 0 rgba(10,14,30,.35),0 .3pt 0 rgba(255,255,255,.9)}
+.theme-letterpress .lp-rule b{width:1.1mm;height:1.1mm;background:#1b2745;transform:rotate(45deg);box-shadow:0 .3pt 0 rgba(255,255,255,.9)}
+.theme-letterpress .lp-foot{display:flex;flex-direction:column;align-items:center;gap:.25em}
+.theme-letterpress .lp-contacts{font-size:1.06em;font-weight:500;letter-spacing:.03em;white-space:nowrap;text-shadow:0 -.22pt .05pt rgba(10,14,30,.42),0 .32pt .12pt rgba(255,255,255,.92)}
+.theme-letterpress .lp-socials{font-style:italic;font-weight:400}
+.theme-letterpress .lp-dot{font-style:normal;margin:0 .55em;opacity:.7}
+.theme-letterpress .lp-addr{font-size:1em;font-style:italic;line-height:1.25;text-shadow:0 -.22pt .05pt rgba(10,14,30,.42),0 .32pt .12pt rgba(255,255,255,.92)}
+.theme-letterpress.size-square .lp-name{font-size:1.8em}
+.theme-letterpress.size-square .lp-contacts{display:flex;flex-direction:column;align-items:center}
+.theme-letterpress.size-square .lp-dot{display:none}
+.theme-letterpress.size-square .lp-rule{width:16mm}
+.theme-letterpress.side-back .safe{justify-content:center}
+.theme-letterpress .lp-back{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2.4mm;width:100%;height:100%}
+.theme-letterpress .lp-seal{position:relative;display:grid;place-items:center;width:23mm;height:23mm;flex:none}
+.theme-letterpress .lp-ring{position:absolute;inset:0;border-radius:50%;box-shadow:inset 0 .5pt .4pt rgba(40,36,28,.28),inset 0 -.5pt .3pt rgba(255,255,255,.95),0 .5pt .3pt rgba(255,255,255,.95),0 -.4pt .3pt rgba(40,36,28,.22)}
+.theme-letterpress .lp-ring::after{content:"";position:absolute;inset:1.3mm;border-radius:50%;box-shadow:inset 0 .4pt .3pt rgba(40,36,28,.24),inset 0 -.4pt .3pt rgba(255,255,255,.95)}
+.theme-letterpress .lp-mono{font-family:"Cormorant Garamond","Cormorant","EB Garamond",Garamond,"Noto Naskh Arabic",serif;font-style:italic;font-weight:500;font-size:8.6mm;line-height:1;letter-spacing:-.02em;color:#e6e3db;text-shadow:0 -.5pt .3pt rgba(40,36,28,.30),0 .55pt .25pt rgba(255,255,255,.98),0 0 .1pt rgba(40,36,28,.15)}
+.theme-letterpress .lp-words{display:flex;flex-direction:column;align-items:center;gap:.45em;max-width:62mm}
+.theme-letterpress .lp-msg{font-style:italic;font-size:1.16em;line-height:1.3;text-shadow:0 -.22pt .05pt rgba(10,14,30,.42),0 .32pt .12pt rgba(255,255,255,.92)}
+.theme-letterpress .lp-company-back{font-size:.8em}
+.theme-letterpress .lp-back.has-qr{display:grid;grid-template-columns:auto 1fr auto;align-items:center;column-gap:4mm}
+.theme-letterpress .lp-back.has-qr .lp-seal{width:19mm;height:19mm}
+.theme-letterpress .lp-back.has-qr .lp-mono{font-size:7mm}
+.theme-letterpress .lp-back.has-qr .lp-words{align-items:center}
+.theme-letterpress .lp-qr{width:20mm;padding:.9mm;border-radius:.6mm;box-shadow:inset 0 .4pt .3pt rgba(40,36,28,.25),inset 0 -.4pt .3pt rgba(255,255,255,.95)}
+.theme-letterpress.size-square .lp-back.has-qr{display:flex;flex-direction:column;gap:2mm}
+.theme-letterpress.size-square .lp-back.has-qr .lp-seal{display:none}
+.theme-letterpress.size-square .lp-qr{width:19mm}
+
+</style>
+</head>
+<body>
+<p class="legend">Square 55 × 55 mm with 3 mm bleed. <span class="k-trim">Blue dashes: trim line.</span> <span class="k-safe">Pink dashes: safe area.</span> Guides do not print.</p><section class="person" aria-label="Marguerite Okafor"><figure class="view"><div class="page"><div class="side side-front theme-letterpress size-square" style="--w:55mm;--h:55mm">
+<div class="art" aria-hidden="true"></div>
+<div class="safe"><div class="lp-top"><p class="lp-company" dir="auto">Crumb &amp; Kiln</p></div>
+<div class="lp-mid"><h1 class="lp-name" dir="auto">Marguerite Okafor</h1><p class="lp-title" dir="auto">Head baker and owner</p></div>
+<div class="lp-rule" aria-hidden="true"><i></i><b></b><i></i></div>
+<div class="lp-foot"><p class="lp-contacts"><span class="ltr" dir="ltr">+1 202 555 0179</span><i class="lp-dot" aria-hidden="true">·</i><span class="ltr" dir="ltr">crumbandkiln.example</span></p><p class="lp-contacts"><span class="ltr" dir="ltr">hello@crumbandkiln.example</span></p><p class="lp-contacts lp-socials"><span dir="auto">@crumbandkiln</span></p><p class="lp-addr" dir="auto">9 Mill Lane, Ashby Fold</p></div></div><div class="guides" aria-hidden="true"><i class="g-trim"></i><i class="g-safe"></i></div>
+</div></div><figcaption>Front · Marguerite Okafor</figcaption></figure><figure class="view"><div class="page last"><div class="side side-back theme-letterpress size-square" style="--w:55mm;--h:55mm">
+<div class="art" aria-hidden="true"></div>
+<div class="safe"><div class="lp-back">
+<div class="lp-seal"><div class="lp-ring" aria-hidden="true"></div><p class="lp-mono" dir="auto">MO</p></div>
+<div class="lp-words"><p class="lp-msg" dir="auto">Sourdough from 7 am, Tuesday to Sunday.</p><p class="lp-company lp-company-back" dir="auto">Crumb &amp; Kiln</p></div>
+
+</div></div><div class="guides" aria-hidden="true"><i class="g-trim"></i><i class="g-safe"></i></div>
+</div></div><figcaption>Back · Marguerite Okafor</figcaption></figure></section>
+<script>(function(){function over(s){return s.scrollHeight>s.clientHeight+1||s.scrollWidth>s.clientWidth+1}
+function fit(){var bad=0;document.querySelectorAll('.side').forEach(function(c){var b=c.querySelector('.safe');var s=1;c.style.setProperty('--scale','1');while(b&&over(b)&&s>0.6){s=Math.round((s-0.025)*1000)/1000;c.style.setProperty('--scale',String(s));}c.setAttribute('data-scale',String(s));if(b&&over(b))bad++;});document.documentElement.setAttribute('data-fit',bad?'overflow':'ok');}
+fit();if(document.fonts&&document.fonts.ready)document.fonts.ready.then(fit);addEventListener('load',fit);addEventListener('beforeprint',fit);})();</script>
+</body>
+</html>

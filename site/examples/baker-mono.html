@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="en" dir="ltr" data-fit="pending">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Marguerite Okafor</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700;800&amp;display=block">
+<style>
+@page{size:61mm 61mm;margin:0}
+:root{--page-w:61mm;--page-h:61mm}
+
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-print-color-adjust:exact;print-color-adjust:exact;-webkit-text-size-adjust:100%}
+body{background:#d8d7d3;color:#1d1d1f;font:13px/1.4 system-ui,-apple-system,"Segoe UI",sans-serif;min-height:100vh;padding:40px 20px;display:flex;flex-direction:column;align-items:center;gap:40px}
+.person,.preview{display:flex;flex-wrap:wrap;gap:28px;justify-content:center;align-items:flex-start}
+.preview{flex-direction:column;align-items:center;gap:12px}
+.preview .pair{display:flex;flex-wrap:wrap;gap:20px;justify-content:center}
+.view{display:flex;flex-direction:column;align-items:center;gap:10px}
+.view figcaption,.preview>figcaption{font-size:13px;color:#4a4a4f}
+.preview>figcaption b{color:#1d1d1f}
+.page{position:relative;flex:none;background:#fff;box-shadow:0 1px 2px rgba(0,0,0,.1),0 16px 40px rgba(0,0,0,.16)}
+.side{position:relative;flex:none;width:calc(var(--w) + 2 * var(--b));height:calc(var(--h) + 2 * var(--b));overflow:hidden;
+  font-size:calc(var(--scale,1) * 7.5pt);line-height:1.3;--b:3mm;--safe:6mm}
+.side>.art{position:absolute;inset:0;overflow:hidden}
+.side>.safe{position:absolute;inset:calc(var(--b) + max(3mm, var(--pad, 4mm)));display:flex;flex-direction:column;overflow:hidden}
+.side img.logo{display:block;object-fit:contain;object-position:var(--logo-pos,left center)}
+[dir="rtl"] .side img.logo{--logo-pos:right center}
+.side .qr svg{display:block;width:100%;height:auto}
+.side .ltr{direction:ltr;unicode-bidi:isolate}
+[dir="rtl"] .side *{letter-spacing:0!important}
+.guides{position:absolute;inset:0;pointer-events:none}
+.guides i{position:absolute;display:block}
+.guides .g-trim{inset:var(--b);outline:.2mm dashed #00a3e0}
+.guides .g-safe{inset:var(--safe);outline:.2mm dashed #e6007e}
+.sheet .slot{position:absolute;overflow:hidden}
+.sheet .slot>.side{position:absolute}
+.sheet .marks{position:absolute;left:0;top:0}
+.sheet .slug{position:absolute;font:4.6pt/1.3 ui-monospace,"SF Mono",Menlo,Consolas,monospace;color:#555;overflow-wrap:anywhere}
+.sheet .slug span{white-space:nowrap}
+.legend{font-size:13px;color:#4a4a4f;text-align:center;max-width:640px}
+.legend .k-trim{color:#0088bb}.legend .k-safe{color:#c4006b}
+@media print{
+  html,body{width:var(--page-w);height:var(--page-h)}
+  body{background:none;padding:0;display:block;min-height:0}
+  .person,.view,.preview,.pair{display:block}
+  figcaption,.legend{display:none}
+  .page{box-shadow:none;break-after:page}
+  .page.last{break-after:auto}
+  .guides{display:none}
+  .print-guides .guides{display:block}
+}
+
+.theme-mono{--pad:4.4mm;background:#0c0d0b;color:#ebe7d9;font-family:"JetBrains Mono","SF Mono",Menlo,Consolas,"Noto Kufi Arabic",monospace;font-size:calc(var(--scale,1) * 6.7pt);line-height:1.38;font-variant-ligatures:none}
+.theme-mono .mo-grid{position:absolute;inset:0;background-image:radial-gradient(circle,rgba(235,231,217,.13) .18mm,transparent .24mm);background-size:2.5mm 2.5mm;background-position:calc(var(--b) + 1.25mm) calc(var(--b) + 1.25mm)}
+.theme-mono .safe{justify-content:space-between}
+.theme-mono .safe>*{flex:none}
+.theme-mono .mo-prompt{color:#7d7a6e;white-space:nowrap}
+.theme-mono .mo-path{color:#7fd1c1}
+.theme-mono .mo-amb{color:#ffb000;font-weight:700}
+.theme-mono .mo-name{font-weight:800;font-size:1.95em;line-height:1.05;letter-spacing:-.035em;color:#ebe7d9}
+.theme-mono .mo-cursor{display:inline-block;width:.5em;height:.95em;margin-inline-start:.18em;vertical-align:-.1em;background:#ffb000}
+.theme-mono .mo-cm{margin-top:.3em;color:#7d7a6e}
+.theme-mono .mo-slash{color:#ffb000}
+.theme-mono .mo-kv{display:flex;flex-direction:column;gap:.05em}
+.theme-mono .mo-kv div{display:flex;gap:.9em;white-space:nowrap}
+.theme-mono .mo-kv dt{color:#ffb000;width:2.6em;flex:none;direction:ltr}
+.theme-mono .mo-kv dt::after{content:":";color:#7d7a6e}
+.theme-mono .mo-kv .mo-addr{white-space:normal}
+.theme-mono .mo-kv dd{min-width:0}
+.theme-mono.size-square .mo-name{font-size:1.55em}
+.theme-mono.size-square .mo-kv{font-size:.92em}
+.theme-mono .mo-back{display:flex;justify-content:space-between;align-items:stretch;gap:4mm;height:100%}
+.theme-mono .mo-words{display:flex;flex-direction:column;gap:.5em;min-width:0}
+.theme-mono .mo-msg{font-size:1.18em;line-height:1.35;color:#ebe7d9;max-width:56mm}
+.theme-mono .mo-init{font-weight:800;font-size:2.6em;color:#ffb000;letter-spacing:-.04em}
+.theme-mono .mo-exit{margin-top:auto;color:#7d7a6e}
+.theme-mono img.mo-logo{height:5mm;max-width:24mm;filter:grayscale(1) invert(1) brightness(1.4)}
+.theme-mono .mo-qrbox{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:1mm;flex:none}
+.theme-mono .mo-qr{width:19mm;border-radius:.6mm;overflow:hidden}
+.theme-mono .mo-qrbox figcaption{font-size:.78em;color:#7d7a6e;white-space:nowrap}
+.theme-mono.size-square .mo-back.has-qr{flex-direction:column;align-items:stretch;justify-content:space-between;gap:2mm}
+.theme-mono.size-square .mo-back.has-qr .mo-exit{display:none}
+.theme-mono.size-square .mo-back.has-qr .mo-msg{font-size:1em;max-width:none}
+.theme-mono.size-square .mo-back.has-qr .mo-qrbox{align-self:flex-end;align-items:flex-end}
+.theme-mono.size-square .mo-qr{width:18mm}
+
+</style>
+</head>
+<body>
+<p class="legend">Square 55 × 55 mm with 3 mm bleed. <span class="k-trim">Blue dashes: trim line.</span> <span class="k-safe">Pink dashes: safe area.</span> Guides do not print.</p><section class="person" aria-label="Marguerite Okafor"><figure class="view"><div class="page"><div class="side side-front theme-mono size-square" style="--w:55mm;--h:55mm">
+<div class="art" aria-hidden="true"><i class="mo-grid"></i></div>
+<div class="safe"><p class="mo-prompt" dir="ltr"><span class="mo-path">~/hello</span> <span class="mo-amb">$</span> whoami</p>
+<div class="mo-id"><h1 class="mo-name" dir="auto">Marguerite Okafor<i class="mo-cursor" aria-hidden="true"></i></h1><p class="mo-cm" dir="auto"><span class="mo-slash" aria-hidden="true">// </span>Head baker and owner @ Crumb &amp; Kiln</p></div>
+<dl class="mo-kv"><div><dt>tel</dt><dd><span class="ltr" dir="ltr">+1 202 555 0179</span></dd></div><div><dt>mail</dt><dd><span class="ltr" dir="ltr">hello@crumbandkiln.example</span></dd></div><div><dt>web</dt><dd><span class="ltr" dir="ltr">crumbandkiln.example</span></dd></div><div><dt>at</dt><dd dir="auto">@crumbandkiln</dd></div><div class="mo-addr"><dt>loc</dt><dd dir="auto">9 Mill Lane, Ashby Fold</dd></div></dl></div><div class="guides" aria-hidden="true"><i class="g-trim"></i><i class="g-safe"></i></div>
+</div></div><figcaption>Front · Marguerite Okafor</figcaption></figure><figure class="view"><div class="page last"><div class="side side-back theme-mono size-square" style="--w:55mm;--h:55mm">
+<div class="art" aria-hidden="true"><i class="mo-grid"></i></div>
+<div class="safe"><div class="mo-back">
+<div class="mo-words"><p class="mo-prompt" dir="ltr"><span class="mo-amb">$</span> cat hello.txt</p><p class="mo-msg" dir="auto">Sourdough from 7 am, Tuesday to Sunday.</p><p class="mo-exit" dir="ltr"><span class="mo-amb">$</span> <i class="mo-cursor" aria-hidden="true"></i></p></div>
+
+</div></div><div class="guides" aria-hidden="true"><i class="g-trim"></i><i class="g-safe"></i></div>
+</div></div><figcaption>Back · Marguerite Okafor</figcaption></figure></section>
+<script>(function(){function over(s){return s.scrollHeight>s.clientHeight+1||s.scrollWidth>s.clientWidth+1}
+function fit(){var bad=0;document.querySelectorAll('.side').forEach(function(c){var b=c.querySelector('.safe');var s=1;c.style.setProperty('--scale','1');while(b&&over(b)&&s>0.6){s=Math.round((s-0.025)*1000)/1000;c.style.setProperty('--scale',String(s));}c.setAttribute('data-scale',String(s));if(b&&over(b))bad++;});document.documentElement.setAttribute('data-fit',bad?'overflow':'ok');}
+fit();if(document.fonts&&document.fonts.ready)document.fonts.ready.then(fit);addEventListener('load',fit);addEventListener('beforeprint',fit);})();</script>
+</body>
+</html>

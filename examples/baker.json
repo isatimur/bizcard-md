@@ -1,0 +1,14 @@
+{
+  "$schema": "../schema/bizcard-md.schema.json",
+  "name": "Marguerite Okafor",
+  "title": "Head baker and owner",
+  "company": "Crumb & Kiln",
+  "phone": "+1 202 555 0179",
+  "email": "hello@crumbandkiln.example",
+  "website": "crumbandkiln.example",
+  "address": "9 Mill Lane, Ashby Fold",
+  "socials": ["@crumbandkiln"],
+  "message": "Sourdough from 7 am, Tuesday to Sunday.",
+  "theme": "studio",
+  "size": "square"
+}

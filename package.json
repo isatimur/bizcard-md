@@ -1,0 +1,54 @@
+{
+  "name": "bizcard-md",
+  "version": "0.1.0",
+  "description": "Describe yourself in a sentence, get print-ready business cards with crop marks. Agent skill and zero-dependency Node CLI.",
+  "type": "module",
+  "bin": {
+    "bizcard-md": "cli/bizcard-md.mjs"
+  },
+  "files": [
+    "cli",
+    "schema",
+    "skills",
+    "README.md",
+    "CHANGELOG.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node --test test/*.test.mjs",
+    "check": "node scripts/check-repo.mjs",
+    "print-check": "node scripts/print-check.mjs",
+    "site": "node scripts/build-site.mjs",
+    "og": "node scripts/og/render-og.mjs",
+    "shots": "node scripts/shoot-site.mjs"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "keywords": [
+    "business-card",
+    "crop-marks",
+    "vcard",
+    "print",
+    "html",
+    "pdf",
+    "agent-skill",
+    "claude-code",
+    "claude-skill",
+    "skills",
+    "cli"
+  ],
+  "author": "Timur Isachenko (https://github.com/isatimur)",
+  "homepage": "https://isatimur.github.io/bizcard-md/",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/isatimur/bizcard-md.git"
+  },
+  "bugs": {
+    "url": "https://github.com/isatimur/bizcard-md/issues"
+  },
+  "license": "MIT",
+  "devDependencies": {
+    "jsqr": "^1.4.0"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "$schema": "../schema/bizcard-md.schema.json",
+  "name": "Saoirse Lindqvist",
+  "title": "Wedding and portrait photographer",
+  "company": "Lindqvist Light",
+  "phone": "+44 7700 900871",
+  "email": "studio@lindqvistlight.example",
+  "website": "lindqvistlight.example",
+  "socials": ["@lindqvist.light"],
+  "message": "Quiet, honest pictures of the days you will want to keep.",
+  "qr": true,
+  "theme": "luxe",
+  "size": "eu"
+}

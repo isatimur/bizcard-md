@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <title>bizcard-md</title>
+  <rect width="64" height="64" rx="12" fill="#1d4a37"/>
+  <rect x="15" y="21" width="34" height="22" fill="#fbfcfd"/>
+  <rect x="19" y="26" width="11" height="3.5" fill="#111417"/>
+  <rect x="19" y="33" width="16" height="2" fill="#4d545c"/>
+  <rect x="19" y="37" width="12" height="2" fill="#4d545c"/>
+  <rect x="40" y="26" width="5" height="5" fill="#e6007e"/>
+  <path d="M15 6v10M15 48v10M49 6v10M49 48v10M3 21h8M3 43h8M53 21h8M53 43h8" stroke="#fbfcfd" stroke-width="2.4"/>
+</svg>

@@ -1,0 +1,14 @@
+{
+  "$schema": "../schema/bizcard-md.schema.json",
+  "name": "Inês Valadares",
+  "title": "Principal architect",
+  "company": "Valadares Sá Arquitetos",
+  "phone": "+44 7700 900418",
+  "email": "ines@valadares-sa.example",
+  "website": "valadares-sa.example",
+  "address": "14 Lantern Yard, London E8",
+  "message": "Houses, schools and small public buildings, designed to age well.",
+  "qr": true,
+  "theme": "swiss",
+  "size": "eu"
+}

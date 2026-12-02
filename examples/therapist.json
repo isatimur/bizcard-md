@@ -1,0 +1,15 @@
+{
+  "$schema": "../schema/bizcard-md.schema.json",
+  "name": "ليلى الحداد",
+  "title": "معالجة نفسية مرخّصة",
+  "company": "عيادة الشاطئ الهادئ",
+  "phone": "+44 7700 900236",
+  "email": "layla@quietshore.example",
+  "website": "quietshore.example",
+  "address": "١٢ شارع الياسمين، الطابق الثاني",
+  "message": "جلسات فردية وللأزواج، في العيادة وعبر الإنترنت.",
+  "qr": true,
+  "theme": "letterpress",
+  "size": "eu",
+  "lang": "ar"
+}

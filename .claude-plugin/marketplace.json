@@ -1,0 +1,19 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-marketplace-manifest.json",
+  "name": "bizcard-md",
+  "owner": {
+    "name": "Timur Isachenko",
+    "url": "https://github.com/isatimur"
+  },
+  "description": "Describe yourself in a sentence, get print-ready business cards with crop marks. Install via /plugin marketplace add isatimur/bizcard-md or npx skills add isatimur/bizcard-md.",
+  "plugins": [
+    {
+      "name": "bizcard-md",
+      "source": "./",
+      "description": "bizcard-md skill: a sentence about you → card JSON → validate → three theme previews → print-ready cards with bleed, or 10-up sheets with crop marks.",
+      "homepage": "https://isatimur.github.io/bizcard-md/",
+      "license": "MIT",
+      "keywords": ["business-card", "print", "crop-marks", "vcard", "qr-code", "agent-skill"]
+    }
+  ]
+}

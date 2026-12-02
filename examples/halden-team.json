@@ -1,0 +1,12 @@
+{
+  "$schema": "../schema/bizcard-md.schema.json",
+  "name": "Halden Bicycle Works",
+  "company": "Halden Bicycle Works",
+  "website": "haldenbikes.example",
+  "address": "Unit 4, Ferry Road Works, Halden Quay",
+  "logo": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCI+PGcgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMGQwZDBkIj48Y2lyY2xlIGN4PSIzMiIgY3k9IjMyIiByPSIyNSIgc3Ryb2tlLXdpZHRoPSI1IiBzdHJva2UtZGFzaGFycmF5PSI0LjIgMi4zNCIvPjxjaXJjbGUgY3g9IjMyIiBjeT0iMzIiIHI9IjIwIiBzdHJva2Utd2lkdGg9IjMiLz48Y2lyY2xlIGN4PSIzMiIgY3k9IjMyIiByPSI2IiBzdHJva2Utd2lkdGg9IjQiLz48L2c+PHBhdGggZD0iTTMyIDI2VjEzTTM3LjcgMzAuMWwxMi40LTRNMzUuNSAzNi45bDcuNiAxMC41TTI4LjUgMzYuOWwtNy42IDEwLjVNMjYuMyAzMC4xbC0xMi40LTQiIHN0cm9rZT0iI2UyMDAxYSIgc3Ryb2tlLXdpZHRoPSI0IiBzdHJva2UtbGluZWNhcD0icm91bmQiLz48L3N2Zz4=",
+  "message": "Hand-built frames, fitted to the rider.",
+  "qr": true,
+  "theme": "swiss",
+  "size": "us"
+}

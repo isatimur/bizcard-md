@@ -1,0 +1,36 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://isatimur.github.io/bizcard-md/bizcard-md.schema.json",
+  "title": "bizcard-md card",
+  "description": "One person's business card. A team CSV can fill name, title, company, phone, email, website, address, socials and message per person.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["name"],
+  "properties": {
+    "$schema": { "type": "string" },
+    "name": { "type": "string", "minLength": 1, "maxLength": 48, "description": "Full name, as it should print." },
+    "title": { "type": "string", "maxLength": 70, "description": "Job title or role." },
+    "company": { "type": "string", "maxLength": 60, "description": "Company, studio or practice." },
+    "phone": { "type": "string", "maxLength": 32, "description": "Phone number, written as it should print, with the country code." },
+    "email": { "type": "string", "maxLength": 64, "pattern": "^[^\\s@<>\"]+@[^\\s@<>\"]+\\.[^\\s@<>\"]+$" },
+    "website": { "type": "string", "maxLength": 64, "description": "Website. The card prints it without https:// and www." },
+    "address": { "type": "string", "maxLength": 120, "description": "Postal address. A newline starts a new line." },
+    "socials": {
+      "type": "array",
+      "maxItems": 4,
+      "items": { "type": "string", "maxLength": 48 },
+      "description": "Social handles or short links, such as \"@crumbandkiln\"."
+    },
+    "logo": {
+      "type": "string",
+      "maxLength": 400000,
+      "pattern": "^(https://[^\\s\"'<>]+|data:image/(png|jpeg|gif|webp|svg\\+xml)(;base64)?,[^\\s\"'<>]+)$",
+      "description": "An https:// image URL or a data:image URI."
+    },
+    "message": { "type": "string", "maxLength": 160, "description": "A short line for the back of the card." },
+    "qr": { "type": "boolean", "description": "Print a QR code on the back that saves the contact (vCard)." },
+    "theme": { "type": "string", "enum": ["letterpress", "swiss", "luxe", "studio", "mono"] },
+    "size": { "type": "string", "enum": ["eu", "us", "square"], "description": "eu 85 x 55 mm, us 3.5 x 2 in, square 55 x 55 mm." },
+    "lang": { "type": "string", "pattern": "^[A-Za-z]{2,3}(-[A-Za-z0-9]{2,8})*$", "description": "Language tag. ar, he, fa and ur read right to left." }
+  }
+}

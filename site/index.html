@@ -1,0 +1,205 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Business card · Describe yourself in a sentence, get print-ready business cards with crop marks.</title>
+<meta name="description" content="Describe yourself in a sentence, get print-ready business cards with crop marks. An open-source agent skill and zero-dependency Node CLI.">
+<link rel="canonical" href="https://isatimur.github.io/bizcard-md/">
+<meta name="theme-color" content="#1d4a37">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Business card">
+<meta property="og:description" content="Describe yourself in a sentence, get print-ready business cards with crop marks.">
+<meta property="og:url" content="https://isatimur.github.io/bizcard-md/">
+<meta property="og:image" content="https://isatimur.github.io/bizcard-md/og.png">
+<meta property="og:image:width" content="1280">
+<meta property="og:image:height" content="640">
+<meta property="og:image:alt" content="Business card: five real business cards from bizcard-md on a green cutting mat.">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="icon" href="favicon-32.png" type="image/png" sizes="32x32">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&amp;family=IBM+Plex+Mono:wght@400;500&amp;display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="top">
+  <div class="wrap top-row">
+    <a class="wordmark" href="./" aria-label="bizcard-md home"><span class="crop" aria-hidden="true"></span>bizcard-md</a>
+    <nav aria-label="Sections">
+      <ul class="nav">
+        <li><a href="#how">How it works</a></li>
+        <li><a href="#themes">Themes</a></li>
+        <li><a href="#print">Print</a></li>
+        <li><a href="#install">Install</a></li>
+        <li><a href="https://github.com/isatimur/bizcard-md">GitHub</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="cmyk" aria-hidden="true"><i></i><i></i><i></i><i></i></span>Business card · agent skill</p>
+        <h1>Describe yourself in a sentence, get print-ready business cards with crop marks.</h1>
+        <p class="lede">Tell your coding agent who you are. It writes a small card file, shows you three looks, and renders cards with bleed, a safe area, and full sheets that line up front to back.</p>
+        <div class="cta">
+          <a class="btn" href="#install">Install the skill</a>
+          <a class="btn btn-quiet" href="#themes">See the themes</a>
+        </div>
+        <p class="one-liner"><code>npx skills add isatimur/bizcard-md</code></p>
+      </div>
+      <div class="mat" aria-label="Five real cards made by bizcard-md">
+        <a class="card c1" href="examples/photographer-luxe.html"><img src="shots/photographer-front.jpg" width="963" height="621" alt="Dark luxe card for a wedding photographer: gold serif name on near-black"></a>
+        <a class="card c2" href="examples/architect-swiss.html"><img src="shots/architect-back.jpg" width="963" height="621" alt="Swiss modernist card back for an architect: white grotesk on signal red with a QR code"></a>
+        <a class="card c3" href="examples/baker-studio.html"><img src="shots/baker-front.jpg" width="621" height="621" alt="Square colour-block card for a baker: blue band, yellow initials, pink dot"></a>
+        <a class="card c4" href="examples/developer-mono.html"><img src="shots/developer-front.jpg" width="1005" height="573" alt="Developer mono card: a terminal prompt with the name and contacts"></a>
+        <a class="card c5" href="examples/therapist-letterpress.html"><img src="shots/therapist-front.jpg" width="963" height="621" alt="Letterpress card for a therapist, set in Arabic, right to left"></a>
+      </div>
+    </div>
+  </section>
+
+  <section id="how" class="how" aria-labelledby="how-title">
+    <div class="wrap">
+      <h2 id="how-title"><span class="num" aria-hidden="true">01</span>How it works</h2>
+      <ol class="steps">
+        <li>
+          <h3>Say who you are</h3>
+          <blockquote class="ask">“Cards for me: Kenji Arroyo, freelance backend developer, Chicago. Put a QR code on the back.”</blockquote>
+          <p>The agent asks only for what is missing, such as a phone number or a short line for the back.</p>
+        </li>
+        <li>
+          <h3>Pick a look</h3>
+          <p>It shows your card in three themes, front and back, side by side. You pick one. It writes a small <code>card.json</code> and checks every field.</p>
+        </li>
+        <li>
+          <h3>Print</h3>
+          <p>One card with 3&nbsp;mm bleed for a print shop, or ten cards to a sheet of A4 or Letter with crop marks for your own printer. A team list in a CSV file gives one card per person.</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <section id="themes" class="themes-band" aria-labelledby="themes-title">
+    <div class="wrap">
+      <h2 id="themes-title"><span class="num" aria-hidden="true">02</span>Five themes</h2>
+      <p class="section-lede">Each theme has its own type, layout and back. Every image here is real output from the engine. Open one to see the print page.</p>
+      <div class="themes">
+        <figure class="theme">
+          <a class="pair" href="examples/therapist-letterpress.html">
+            <img src="shots/therapist-front.jpg" width="963" height="621" loading="lazy" alt="Letterpress front: an Arabic name in a classic serif, centred on soft cotton stock">
+            <img src="shots/therapist-back.jpg" width="963" height="621" loading="lazy" alt="Letterpress back: a blind-pressed monogram, a short Arabic line and a QR code">
+          </a>
+          <figcaption><b>letterpress</b> Classic serif on cotton stock, a blind-pressed monogram.</figcaption>
+        </figure>
+        <figure class="theme">
+          <a class="pair" href="examples/architect-swiss.html">
+            <img src="shots/architect-front.jpg" width="963" height="621" loading="lazy" alt="Swiss front: grotesk name on white, a strict contact grid and a red square">
+            <img src="shots/architect-back.jpg" width="963" height="621" loading="lazy" alt="Swiss back: the company name large in white on signal red">
+          </a>
+          <figcaption><b>swiss</b> Grotesk on a strict grid; black, white and one red.</figcaption>
+        </figure>
+        <figure class="theme">
+          <a class="pair" href="examples/photographer-luxe.html">
+            <img src="shots/photographer-front.jpg" width="963" height="621" loading="lazy" alt="Luxe front: gold serif name and spaced capitals on near-black">
+            <img src="shots/photographer-back.jpg" width="963" height="621" loading="lazy" alt="Luxe back: a gold monogram ring, an italic line and a framed QR code">
+          </a>
+          <figcaption><b>luxe</b> Near-black stock, gold foil-like serif, a monogram.</figcaption>
+        </figure>
+        <figure class="theme">
+          <a class="pair square" href="examples/baker-studio.html">
+            <img src="shots/baker-front.jpg" width="621" height="621" loading="lazy" alt="Studio front: blue band, large yellow initials, a pink dot, bold name">
+            <img src="shots/baker-back.jpg" width="621" height="621" loading="lazy" alt="Studio back: a bold line on yellow with a blue circle and a black company pill">
+          </a>
+          <figcaption><b>studio</b> Colour blocks, big initials, a loud back.</figcaption>
+        </figure>
+        <figure class="theme">
+          <a class="pair" href="examples/developer-mono.html">
+            <img src="shots/developer-front.jpg" width="1005" height="573" loading="lazy" alt="Mono front: a terminal prompt, the name with a block cursor, contacts as key and value">
+            <img src="shots/developer-back.jpg" width="1005" height="573" loading="lazy" alt="Mono back: a short message as terminal output and a QR code labelled contact.vcf">
+          </a>
+          <figcaption><b>mono</b> A terminal on a dot grid, for people who ship code.</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section id="print" class="print" aria-labelledby="print-title">
+    <div class="wrap print-grid">
+      <div>
+        <h2 id="print-title"><span class="num" aria-hidden="true">03</span>Made for the printer</h2>
+        <dl class="specs">
+          <div><dt>Sizes</dt><dd>EU 85 × 55 mm, US 3.5 × 2 in, square 55 × 55 mm</dd></div>
+          <div><dt>One card</dt><dd>Trim size plus 3 mm bleed on every edge. The screen view shows the trim line and the safe area; the guides do not print.</dd></div>
+          <div><dt>Sheets</dt><dd>Ten cards on A4 or US Letter, crop marks in the margin, fronts and backs on alternate pages.</dd></div>
+          <div><dt>Duplex</dt><dd>Backs are mirrored so each one lands behind its own front. Flip on the long or the short edge. A test checks every slot.</dd></div>
+          <div><dt>QR code</dt><dd>An optional vCard on the back. Scan it and the phone offers to save the contact.</dd></div>
+          <div><dt>Any script</dt><dd>Arabic and Hebrew run right to left. All text is escaped.</dd></div>
+        </dl>
+      </div>
+      <div class="proofs">
+        <figure class="proof sheet">
+          <a href="examples/halden-team-a4.html"><img src="shots/sheet-a4.jpg" width="1191" height="1685" loading="lazy" alt="An A4 sheet with ten Swiss cards for a team of four, crop marks in the margins and a slug line"></a>
+          <figcaption>A4, 10-up, team of four from a CSV file</figcaption>
+        </figure>
+        <figure class="proof guides">
+          <img src="shots/guides.jpg" width="696" height="693" loading="lazy" alt="A square card with its bleed, a blue dashed trim line and a pink dashed safe area">
+          <figcaption>Bleed, <span class="k-trim">trim</span> and <span class="k-safe">safe area</span></figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section id="examples" class="examples" aria-labelledby="examples-title">
+    <div class="wrap">
+      <h2 id="examples-title"><span class="num" aria-hidden="true">04</span>Examples</h2>
+      <p class="section-lede">Invented people and businesses. Each one opens the print page.</p>
+      <ul class="ex-list">
+        <li><a href="examples/architect-swiss.html"><b>Inês Valadares</b><span>Architect · swiss · EU</span></a></li>
+        <li><a href="examples/baker-studio.html"><b>Marguerite Okafor</b><span>Baker · studio · square</span></a></li>
+        <li><a href="examples/developer-mono.html"><b>Kenji Arroyo</b><span>Freelance developer · mono · US</span></a></li>
+        <li><a href="examples/therapist-letterpress.html"><b lang="ar" dir="rtl">ليلى الحداد</b><span>Therapist · letterpress · Arabic</span></a></li>
+        <li><a href="examples/photographer-luxe.html"><b>Saoirse Lindqvist</b><span>Photographer · luxe · EU</span></a></li>
+        <li><a href="examples/halden-team-a4.html"><b>Halden Bicycle Works</b><span>Team of four from CSV · A4 sheet</span></a></li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="install" class="install-band" aria-labelledby="install-title">
+    <div class="wrap">
+      <h2 id="install-title"><span class="num" aria-hidden="true">05</span>Install</h2>
+      <div class="install">
+        <div>
+          <h3>Claude Code plugin</h3>
+          <pre><code>/plugin marketplace add isatimur/bizcard-md
+/plugin install bizcard-md@bizcard-md</code></pre>
+        </div>
+        <div>
+          <h3>Any agent, via skills.sh</h3>
+          <pre><code>npx skills add isatimur/bizcard-md</code></pre>
+        </div>
+        <div>
+          <h3>Command line</h3>
+          <pre><code>npx bizcard-md render card.json --sheet a4</code></pre>
+        </div>
+      </div>
+      <p class="note">Node 20 or newer. Nothing else to install. Playwright is optional, for PDF export.</p>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="wrap foot-row">
+    <p class="wordmark"><span class="crop" aria-hidden="true"></span>bizcard-md</p>
+    <p>Open source under the MIT licence. <a href="https://github.com/isatimur/bizcard-md">Source on GitHub</a>.</p>
+    <p>More agent skills: <a href="https://github.com/isatimur/presentation-md">presentation-md</a>, <a href="https://github.com/isatimur/menu-md">menu-md</a>, <a href="https://github.com/isatimur/invoice-md">invoice-md</a>, <a href="https://github.com/isatimur/certificate-md">certificate-md</a>.</p>
+  </div>
+</footer>
+</body>
+</html>

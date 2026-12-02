@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="en" dir="ltr" data-fit="pending">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Marguerite Okafor</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wdth,wght@12..96,75..100,300..800&amp;display=block">
+<style>
+@page{size:61mm 61mm;margin:0}
+:root{--page-w:61mm;--page-h:61mm}
+
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-print-color-adjust:exact;print-color-adjust:exact;-webkit-text-size-adjust:100%}
+body{background:#d8d7d3;color:#1d1d1f;font:13px/1.4 system-ui,-apple-system,"Segoe UI",sans-serif;min-height:100vh;padding:40px 20px;display:flex;flex-direction:column;align-items:center;gap:40px}
+.person,.preview{display:flex;flex-wrap:wrap;gap:28px;justify-content:center;align-items:flex-start}
+.preview{flex-direction:column;align-items:center;gap:12px}
+.preview .pair{display:flex;flex-wrap:wrap;gap:20px;justify-content:center}
+.view{display:flex;flex-direction:column;align-items:center;gap:10px}
+.view figcaption,.preview>figcaption{font-size:13px;color:#4a4a4f}
+.preview>figcaption b{color:#1d1d1f}
+.page{position:relative;flex:none;background:#fff;box-shadow:0 1px 2px rgba(0,0,0,.1),0 16px 40px rgba(0,0,0,.16)}
+.side{position:relative;flex:none;width:calc(var(--w) + 2 * var(--b));height:calc(var(--h) + 2 * var(--b));overflow:hidden;
+  font-size:calc(var(--scale,1) * 7.5pt);line-height:1.3;--b:3mm;--safe:6mm}
+.side>.art{position:absolute;inset:0;overflow:hidden}
+.side>.safe{position:absolute;inset:calc(var(--b) + max(3mm, var(--pad, 4mm)));display:flex;flex-direction:column;overflow:hidden}
+.side img.logo{display:block;object-fit:contain;object-position:var(--logo-pos,left center)}
+[dir="rtl"] .side img.logo{--logo-pos:right center}
+.side .qr svg{display:block;width:100%;height:auto}
+.side .ltr{direction:ltr;unicode-bidi:isolate}
+[dir="rtl"] .side *{letter-spacing:0!important}
+.guides{position:absolute;inset:0;pointer-events:none}
+.guides i{position:absolute;display:block}
+.guides .g-trim{inset:var(--b);outline:.2mm dashed #00a3e0}
+.guides .g-safe{inset:var(--safe);outline:.2mm dashed #e6007e}
+.sheet .slot{position:absolute;overflow:hidden}
+.sheet .slot>.side{position:absolute}
+.sheet .marks{position:absolute;left:0;top:0}
+.sheet .slug{position:absolute;font:4.6pt/1.3 ui-monospace,"SF Mono",Menlo,Consolas,monospace;color:#555;overflow-wrap:anywhere}
+.sheet .slug span{white-space:nowrap}
+.legend{font-size:13px;color:#4a4a4f;text-align:center;max-width:640px}
+.legend .k-trim{color:#0088bb}.legend .k-safe{color:#c4006b}
+@media print{
+  html,body{width:var(--page-w);height:var(--page-h)}
+  body{background:none;padding:0;display:block;min-height:0}
+  .person,.view,.preview,.pair{display:block}
+  figcaption,.legend{display:none}
+  .page{box-shadow:none;break-after:page}
+  .page.last{break-after:auto}
+  .guides{display:none}
+  .print-guides .guides{display:block}
+}
+
+.theme-studio{--pad:4.5mm;--block:calc(var(--w) * .36);background:#fff;color:#121212;font-family:"Bricolage Grotesque","Avenir Next","Helvetica Neue",Arial,"Noto Kufi Arabic",sans-serif;font-size:calc(var(--scale,1) * 7.2pt);line-height:1.22;font-variation-settings:"opsz" 14}
+.theme-studio .st-block{position:absolute;top:0;bottom:0;inset-inline-start:0;width:calc(var(--b) + var(--block));background:#2140ff;overflow:hidden}
+.theme-studio .st-big{position:absolute;inset-inline-start:calc(var(--b) + 2.2mm);bottom:calc(var(--b) - 4.2mm);font-family:"Bricolage Grotesque","Avenir Next","Helvetica Neue",Arial,"Noto Kufi Arabic",sans-serif;font-weight:800;font-size:23mm;line-height:.8;letter-spacing:-.01em;color:#ffd23f;font-variation-settings:"opsz" 96,"wdth" 75;white-space:nowrap}
+.theme-studio .st-dot{position:absolute;top:calc(var(--b) + 4mm);inset-inline-start:calc(var(--b) + var(--block) - 2.6mm);width:5.2mm;height:5.2mm;border-radius:50%;background:#ff8fb1}
+.theme-studio .st-col{display:flex;flex-direction:column;justify-content:space-between;height:100%;margin-inline-start:calc(var(--block) - var(--pad) + 5.5mm)}
+.theme-studio .st-col>*{flex:none}
+.theme-studio .st-company{font-weight:700;font-size:.92em;letter-spacing:.01em;color:#2140ff}
+.theme-studio img.st-logo{height:5.5mm;max-width:26mm}
+.theme-studio .st-name{font-weight:800;font-size:2.05em;line-height:.95;letter-spacing:-.018em;word-spacing:.04em;font-variation-settings:"opsz" 48,"wdth" 90}
+.theme-studio .st-title{margin-top:.35em;font-weight:500;font-size:1.02em;color:#2140ff}
+.theme-studio .st-contacts{font-size:.98em;font-weight:500;display:flex;flex-direction:column;gap:.1em}
+.theme-studio .st-contacts p{white-space:nowrap}
+.theme-studio .st-addr{white-space:normal!important;color:#555;font-weight:400}
+.theme-studio.size-square{--block:0mm}
+.theme-studio.size-square .st-block{inset-inline-start:0;width:auto;inset-inline-end:0;bottom:auto;height:calc(var(--b) + var(--h) * .34)}
+.theme-studio.size-square .st-big{font-size:17mm;bottom:-3.2mm;inset-inline-start:calc(var(--b) + 3mm)}
+.theme-studio.size-square .st-dot{top:calc(var(--b) + var(--h) * .34 - 2.6mm);inset-inline-start:auto;inset-inline-end:calc(var(--b) + 5mm)}
+.theme-studio.size-square .st-col{margin-inline-start:0;padding-top:calc(var(--h) * .34 - var(--pad) + 3mm)}
+.theme-studio.size-square .st-head{display:none}
+.theme-studio.size-square .st-name{font-size:1.7em}
+.theme-studio.size-square .st-contacts{font-size:.9em}
+.theme-studio.side-back{background:#ffd23f}
+.theme-studio .st-arc{position:absolute;inset-inline-end:calc(var(--b) - 9mm);top:calc(var(--b) - 9mm);width:26mm;height:26mm;border-radius:50%;background:#2140ff}
+.theme-studio .st-back{display:flex;flex-direction:column;justify-content:space-between;height:100%}
+.theme-studio .st-msg{font-weight:750;font-size:1.85em;line-height:1.04;letter-spacing:-.012em;word-spacing:.06em;max-width:54mm;font-variation-settings:"opsz" 36,"wdth" 92}
+.theme-studio .st-back.has-qr .st-msg{font-size:1.65em}
+.theme-studio .st-row{display:flex;justify-content:space-between;align-items:flex-end;gap:3mm}
+.theme-studio .st-pill{font-weight:700;font-size:.9em;padding:.35em .9em .4em;border-radius:99px;background:#121212;color:#ffd23f;white-space:nowrap}
+.theme-studio .st-qr{width:17mm;flex:none;padding:.6mm;background:#fff;border-radius:1mm}
+.theme-studio.size-square .st-msg{font-size:1.55em;max-width:29mm}
+.theme-studio.size-square .st-back.has-qr .st-msg{font-size:1.3em}
+.theme-studio.size-square .st-qr{width:15mm}
+
+</style>
+</head>
+<body>
+<p class="legend">Square 55 × 55 mm with 3 mm bleed. <span class="k-trim">Blue dashes: trim line.</span> <span class="k-safe">Pink dashes: safe area.</span> Guides do not print.</p><section class="person" aria-label="Marguerite Okafor"><figure class="view"><div class="page"><div class="side side-front theme-studio size-square" style="--w:55mm;--h:55mm">
+<div class="art" aria-hidden="true"><div class="st-block"><span class="st-big" dir="auto">MO</span></div><i class="st-dot"></i></div>
+<div class="safe"><div class="st-col">
+<div class="st-head"><p class="st-company" dir="auto">Crumb &amp; Kiln</p></div>
+<div class="st-id"><h1 class="st-name" dir="auto">Marguerite Okafor</h1><p class="st-title" dir="auto">Head baker and owner</p></div>
+<div class="st-contacts"><p><span class="ltr" dir="ltr">+1 202 555 0179</span></p><p><span class="ltr" dir="ltr">hello@crumbandkiln.example</span></p><p><span class="ltr" dir="ltr">crumbandkiln.example</span></p><p dir="auto">@crumbandkiln</p><p class="st-addr" dir="auto">9 Mill Lane, Ashby Fold</p></div>
+</div></div><div class="guides" aria-hidden="true"><i class="g-trim"></i><i class="g-safe"></i></div>
+</div></div><figcaption>Front · Marguerite Okafor</figcaption></figure><figure class="view"><div class="page last"><div class="side side-back theme-studio size-square" style="--w:55mm;--h:55mm">
+<div class="art" aria-hidden="true"><i class="st-arc"></i></div>
+<div class="safe"><div class="st-back">
+<p class="st-msg" dir="auto">Sourdough from 7 am, Tuesday to Sunday.</p>
+<div class="st-row"><p class="st-pill" dir="auto">Crumb &amp; Kiln</p></div>
+</div></div><div class="guides" aria-hidden="true"><i class="g-trim"></i><i class="g-safe"></i></div>
+</div></div><figcaption>Back · Marguerite Okafor</figcaption></figure></section>
+<script>(function(){function over(s){return s.scrollHeight>s.clientHeight+1||s.scrollWidth>s.clientWidth+1}
+function fit(){var bad=0;document.querySelectorAll('.side').forEach(function(c){var b=c.querySelector('.safe');var s=1;c.style.setProperty('--scale','1');while(b&&over(b)&&s>0.6){s=Math.round((s-0.025)*1000)/1000;c.style.setProperty('--scale',String(s));}c.setAttribute('data-scale',String(s));if(b&&over(b))bad++;});document.documentElement.setAttribute('data-fit',bad?'overflow':'ok');}
+fit();if(document.fonts&&document.fonts.ready)document.fonts.ready.then(fit);addEventListener('load',fit);addEventListener('beforeprint',fit);})();</script>
+</body>
+</html>

@@ -1,0 +1,10 @@
+{
+  "$schema": "https://skills.sh/schemas/skills.sh.schema.json",
+  "groupings": [
+    {
+      "title": "Business card",
+      "description": "Describe yourself in a sentence, get print-ready business cards with crop marks.",
+      "skills": ["bizcard-md"]
+    }
+  ]
+}

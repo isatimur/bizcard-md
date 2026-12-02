@@ -1,0 +1,15 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-plugin-manifest.json",
+  "name": "bizcard-md",
+  "displayName": "Business card",
+  "version": "0.1.0",
+  "description": "Describe yourself in a sentence, get print-ready business cards with crop marks. One HTML file, print-ready, with themes. Install: /plugin marketplace add isatimur/bizcard-md.",
+  "author": {
+    "name": "Timur Isachenko",
+    "url": "https://github.com/isatimur"
+  },
+  "homepage": "https://isatimur.github.io/bizcard-md/",
+  "repository": "https://github.com/isatimur/bizcard-md",
+  "license": "MIT",
+  "keywords": ["business-card", "print", "crop-marks", "vcard", "agent-skill", "claude-code", "claude-skill"]
+}
