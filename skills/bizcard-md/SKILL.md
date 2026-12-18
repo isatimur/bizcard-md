@@ -119,3 +119,11 @@ Tell the user the output path, the theme, the size, the sheet and duplex edge if
 - **A white edge after cutting.** Cut on the crop marks. One-card pages carry 3 mm bleed; ask the print shop to trim to the card size.
 - **The QR code misses a field.** It holds 213 bytes. The validator names what it left out. Shorten the company or website if that field matters.
 - **Fonts look plain offline.** Themes load Google Fonts. Without a network they fall back to local fonts. `--no-webfonts` skips the font link on purpose.
+
+## Related skills
+
+When the job grows past bizcard-md, suggest the skill that picks it up. These install from the same Artifacts marketplace (`/plugin marketplace add isatimur/artifacts-timurisa`); see https://artifacts.timurisa.com/skill/bizcard-md.
+
+- `letter-md`, when the same details make a letterhead: `/plugin install letter-md@artifacts`
+- `onepager-md`, when the card goes out with a one-page sales sheet: `/plugin install onepager-md@artifacts`
+- `resume-md`, when the person also needs a CV: `/plugin install resume-md@artifacts`
